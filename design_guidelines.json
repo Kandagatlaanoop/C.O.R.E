@@ -1,0 +1,136 @@
+{
+  "identity": {
+    "name": "E1",
+    "archetype": "Eco-Command",
+    "mission": "Create a climate action dashboard that feels like a sci-fi control room for Earth. Dark, urgent, technical, and hopeful.",
+    "principles": [
+      "Fusion: Mix 'Botanical Organic' with 'Cyberpunk HUD'.",
+      "Emotion: Urgency (Red/Orange alerts) vs. Hope (Green automation savings).",
+      "Density: High data density, but scannable via contrast.",
+      "Depth: Use glassmorphism and layering to create a 3D feel without 3D libraries."
+    ]
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Barlow Condensed",
+        "url": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&display=swap",
+        "usage": "Headings, Data Values, KPIs",
+        "class": "font-heading"
+      },
+      {
+        "family": "Manrope",
+        "url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap",
+        "usage": "Body text, Labels, UI elements",
+        "class": "font-sans"
+      }
+    ],
+    "rules": {
+      "headings": "uppercase tracking-wider font-bold text-white/90",
+      "values": "font-heading text-4xl md:text-6xl font-medium tracking-tight text-primary",
+      "labels": "text-xs uppercase tracking-[0.2em] text-muted-foreground font-sans"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#020804",
+      "foreground": "#e2e8f0",
+      "card": "rgba(5, 26, 16, 0.6)",
+      "card-foreground": "#e2e8f0",
+      "popover": "#051a10",
+      "popover-foreground": "#e2e8f0",
+      "primary": "#00ff9d",
+      "primary-foreground": "#020804",
+      "secondary": "#10b981",
+      "secondary-foreground": "#ffffff",
+      "muted": "rgba(255, 255, 255, 0.05)",
+      "muted-foreground": "#94a3b8",
+      "accent": "#ccff00",
+      "accent-foreground": "#020804",
+      "destructive": "#ff3b30",
+      "destructive-foreground": "#ffffff",
+      "border": "rgba(255, 255, 255, 0.1)",
+      "input": "rgba(255, 255, 255, 0.1)",
+      "ring": "#00ff9d"
+    },
+    "gradients": {
+      "glow": "radial-gradient(circle at center, rgba(0, 255, 157, 0.15) 0%, transparent 70%)",
+      "surface": "linear-gradient(180deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0) 100%)"
+    }
+  },
+  "layout": {
+    "grid_system": "Bento Grid Mode B (High Density)",
+    "spacing": {
+      "container_padding": "p-4 md:p-8",
+      "gap": "gap-4 md:gap-6",
+      "internal_padding": "p-6"
+    },
+    "structure": {
+      "sidebar": "fixed left-0 top-0 h-full w-16 md:w-64 bg-black/40 backdrop-blur-xl border-r border-white/10 z-50 hidden md:flex flex-col",
+      "mobile_nav": "fixed bottom-0 left-0 w-full h-16 bg-black/80 backdrop-blur-xl border-t border-white/10 z-50 flex md:hidden justify-around items-center",
+      "main_content": "md:pl-64 min-h-screen bg-[#020804] relative overflow-hidden"
+    }
+  },
+  "components": {
+    "Card": {
+      "base": "relative overflow-hidden rounded-xl border border-white/10 bg-card backdrop-blur-md transition-all duration-300 hover:border-primary/50",
+      "header": "flex flex-row items-center justify-between space-y-0 pb-2",
+      "title": "text-sm font-medium text-muted-foreground uppercase tracking-wider",
+      "content": "p-6 pt-0"
+    },
+    "Button": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_rgba(0,255,157,0.3)] font-bold uppercase tracking-wide rounded-md",
+      "outline": "border-primary/50 text-primary hover:bg-primary/10 hover:text-primary-foreground uppercase tracking-wide rounded-md",
+      "ghost": "hover:bg-white/5 text-muted-foreground hover:text-white"
+    },
+    "Charts": {
+      "library": "recharts",
+      "theme": {
+        "background": "transparent",
+        "text": "#94a3b8",
+        "grid": "#334155",
+        "tooltip": {
+          "bg": "#051a10",
+          "border": "#10b981",
+          "text": "#e2e8f0"
+        }
+      }
+    },
+    "AutomationToggle": {
+      "wrapper": "flex items-center justify-between p-4 rounded-lg border border-white/5 bg-white/5 hover:bg-white/10 transition-colors",
+      "label": "font-medium text-white",
+      "sublabel": "text-xs text-muted-foreground"
+    }
+  },
+  "visual_enhancers": {
+    "background_texture": {
+      "url": "https://images.unsplash.com/photo-1649300610544-9a9a1c315d0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRhcmslMjBncmVlbiUyMHRvcG9ncmFwaGljJTIwbWFwfGVufDB8fHx8MTc2OTU4MjAzMnww&ixlib=rb-4.1.0&q=85",
+      "style": "fixed inset-0 w-full h-full object-cover opacity-20 mix-blend-overlay pointer-events-none z-0"
+    },
+    "glass_effect": "backdrop-blur-xl bg-black/40 border border-white/10 shadow-2xl",
+    "neon_glow": "shadow-[0_0_15px_rgba(0,255,157,0.15)]"
+  },
+  "images": {
+    "overview_bg": "https://images.unsplash.com/photo-1649300610544-9a9a1c315d0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRhcmslMjBncmVlbiUyMHRvcG9ncmFwaGljJTIwbWFwfGVufDB8fHx8MTc2OTU4MjAzMnww&ixlib=rb-4.1.0&q=85",
+    "solar_card_bg": "https://images.unsplash.com/photo-1539843613844-3b84a3d45389?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxzb2xhciUyMHBhbmVsJTIwdGV4dHVyZSUyMGRhcmt8ZW58MHx8fHwxNzY5NTgyMDM1fDA&ixlib=rb-4.1.0&q=85",
+    "wind_card_bg": "https://images.unsplash.com/photo-1668344202615-6bc95c528fac?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwd2luZCUyMHR1cmJpbmUlMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njk1ODIwMzR8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'recharts', 'lucide-react', 'clsx', 'tailwind-merge' if not present.",
+    "2. THEME: Apply the dark theme colors to 'tailwind.config.js' immediately. This is a DARK MODE ONLY app.",
+    "3. FONTS: Add the Google Fonts import to 'index.css'.",
+    "4. LAYOUT: Build the 'Sidebar' component first, then the 'DashboardLayout' wrapper.",
+    "5. DATA: Create a 'mockData.js' file with realistic energy/water/transport data. Do not hardcode values in components.",
+    "6. CHARTS: Use Recharts. Style them to match the 'Eco-Command' aesthetic (hide grid lines, use custom tooltips).",
+    "7. AUTOMATION: The 'Automation' tab should feel like a control panel. Use toggles and sliders.",
+    "8. UNIVERSAL: Ensure all interactive elements have 'data-testid'.",
+    "9. CRITICAL: Do not use 'white' text on 'white' background. Always check contrast."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop': No generic gradients, no centered text layouts.",
+    "Micro-interactions: Add hover states to everything. Cards should lift, buttons should glow.",
+    "Spacing: Use 'gap-6' or 'gap-8' for grid layouts. Don't cram content.",
+    "Accessibility: Ensure text contrast is > 4.5:1. Use 'text-muted-foreground' for secondary text, not arbitrary gray.",
+    "Motion: Use 'framer-motion' for page transitions if possible, or simple CSS transitions."
+  ]
+}
